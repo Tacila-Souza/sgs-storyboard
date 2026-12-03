@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Seven — Storyboard · O dia da professora</title>
+  <style>
+    :root {
+      --ink: #141414;
+      --paper: #FFFDF7;
+      --pink: #F3C6B6;
+      --blue: #C7E6F5;
+      --cream: #FFF1C9;
+      --indigo: #3A4A86;
+      --amber: #E8A23A;
+      --green: #0F9F7A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--blue);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 24px;
+      background: var(--ink);
+      color: #FFFFFF;
+      border-bottom: 6px solid var(--amber);
+    }
+    .toolbar strong { font-family: "Comic Sans MS", "Segoe UI", sans-serif; letter-spacing: .04em; font-size: 15px; }
+    .toolbar span { font-size: 12px; color: var(--cream); }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      border: 3px solid var(--ink);
+      border-radius: 12px;
+      padding: 10px 18px;
+      background: var(--cream);
+      color: var(--ink);
+      font: 700 14px "Comic Sans MS", "Segoe UI", sans-serif;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .btn:hover { background: #FFE7A8; }
+    main {
+      width: min(1320px, 100%);
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    header.intro {
+      margin: 0 0 28px;
+      padding: 26px 28px;
+      background: var(--paper);
+      border: 5px solid var(--ink);
+      border-radius: 22px;
+      box-shadow: 6px 6px 0 var(--amber);
+    }
+    header.intro h1 {
+      margin: 0 0 8px;
+      font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+      font-size: 28px;
+    }
+    header.intro p { margin: 0; max-width: 880px; }
+    header.intro .chips { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      padding: 7px 14px;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      background: var(--cream);
+      font: 700 12px "Comic Sans MS", "Segoe UI", sans-serif;
+    }
+    figure {
+      margin: 0 0 34px;
+      background: var(--paper);
+      border: 5px solid var(--ink);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 6px 6px 0 var(--indigo);
+    }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption {
+      padding: 16px 22px 20px;
+      border-top: 5px solid var(--ink);
+      background: var(--paper);
+    }
+    figcaption strong {
+      display: block;
+      font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+      font-size: 15px;
+      color: var(--indigo);
+      letter-spacing: .04em;
+    }
+    figcaption p { margin: 6px 0 0; font-size: 15px; }
+    figcaption small { display: block; margin-top: 8px; color: #6B7280; font-size: 12px; }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+      font-size: 13px;
+    }
+    @media print {
+      @page { size: A4 landscape; margin: 10mm; }
+      body { background: #FFFFFF; }
+      .toolbar { display: none; }
+      main { width: 100%; padding: 0; }
+      header.intro { border: 0; box-shadow: none; padding: 0 0 12px; }
+      figure { break-after: page; page-break-after: always; box-shadow: none; border: 0; margin: 0; }
+      figure img { width: 100%; }
+      figcaption { padding: 10px 0 0; border-top: 2px solid var(--ink); }
+      footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <strong>THE SEVEN · STORYBOARD HQ</strong><br>
+      <span>O dia da professora · 11 quadros</span>
+    </div>
+    <a class="btn" href="storyboard-professor.pdf" target="_blank" rel="noopener">Abrir / salvar PDF</a>
+  </div>
+
+  <main>
+    <header class="intro">
+      <h1>Storyboard — O dia da professora</h1>
+      <p>Uma sequência de 11 quadros em HQ autoral, com traço solto, cores pastéis e balões manuscritos. A narrativa acompanha a professora Liliane Nascimento desde a decisão de trocar a prova por seminários até o ranking final, passando por configuração, chamada, apresentação ao vivo e avaliação por pares.</p>
+      <div class="chips">
+        <span class="chip">Protagonista: Profa. Liliane Nascimento</span>
+        <span class="chip">Estilo: HQ cartoonesca, traço à mão</span>
+        <span class="chip">Disciplina: Desenvolvimento de Projetos Web</span>
+        <span class="chip">Pesos: 75% professora / 25% pares</span>
+      </div>
+    </header>
+
+    <figure>
+      <img src="panels/00-capa.png" alt="Capa do storyboard: O dia da professora">
+      <figcaption><strong>CAPA</strong><p>The Seven · Storyboard em estilo HQ.</p></figcaption>
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-01.png" alt="Quadro 1 — A decisão">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-02.png" alt="Quadro 2 — O caderno e a planilha">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-03.png" alt="Quadro 3 — A indicação do SGS">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-04.png" alt="Quadro 4 — Acesso e agendamento">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-05.png" alt="Quadro 5 — Critérios e pesos">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-06.png" alt="Quadro 6 — Explicando a turma">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-07.png" alt="Quadro 7 — Chamada">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-08.png" alt="Quadro 8 — Começa a apresentação">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-09.png" alt="Quadro 9 — A dúvida do Rafael">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-10.png" alt="Quadro 10 — Avaliação e ranking">
+      
+    </figure>
+
+    <figure>
+      <img src="panels/quadro-11.png" alt="Quadro 11 — Motivação">
+      
+    </figure>
+
+    <footer>Storyboard HQ produzido na Etapa 2 · The Seven / SGS · Dezembro de 2026</footer>
+  </main>
+</body>
+</html>
